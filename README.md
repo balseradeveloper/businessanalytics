@@ -1,96 +1,49 @@
-# BUSINESSANALYTICS FOR [DOLIBARR ERP & CRM](https://www.dolibarr.org)
+# BUSINESSANALYTICS PARA [DOLIBARR ERP & CRM](https://www.dolibarr.org)
 
-## Features
+## Características
 
-Description of the module...
+BusinessAnalytics es un módulo para Dolibarr ERP & CRM que permite analizar y visualizar datos empresariales de manera sencilla y eficiente. Con este módulo podrás obtener informes personalizados, gráficos interactivos y métricas clave para la toma de decisiones.
 
-<!--
-![Screenshot businessanalytics](img/screenshot_businessanalytics.png?raw=true "BusinessAnalytics"){imgmd}
--->
+- Informes dinámicos y personalizables
+- Visualización de datos con gráficos y tablas
+- Filtros avanzados por fechas, usuarios y entidades
+- Exportación de resultados a Excel y PDF
+- Integración con otros módulos de Dolibarr
 
-Other external modules are available on [Dolistore.com](https://www.dolistore.com).
+Otros módulos externos están disponibles en [Dolistore.com](https://www.dolistore.com).
 
-## Translations
+## Traducciones
 
-Translations can be completed manually by editing files in the module directories under `langs`.
-
-<!--
-This module contains also a sample configuration for Transifex, under the hidden directory [.tx](.tx), so it is possible to manage translation using this service.
-
-For more information, see the [translator's documentation](https://wiki.dolibarr.org/index.php/Translator_documentation).
-
-There is a [Transifex project](https://transifex.com/projects/p/dolibarr-module-template) for this module.
--->
+Las traducciones pueden completarse manualmente editando los archivos en el directorio `langs` del módulo.
 
 
-## Installation
+## Autor
 
-Prerequisites: You must have Dolibarr ERP & CRM software installed. You can download it from [Dolistore.org](https://www.dolibarr.org).
-You can also get a ready-to-use instance in the cloud from https://saas.dolibarr.org
+Daniel Fernández Balsera 
 
+## Instalación
 
-### From the ZIP file and GUI interface
+**Requisitos previos:** Debes tener instalado Dolibarr ERP & CRM. Puedes descargarlo desde [Dolistore.org](https://www.dolibarr.org) o usar una instancia en la nube en https://saas.dolibarr.org.
 
-If the module is a ready-to-deploy zip file, so with a name `module_xxx-version.zip` (e.g., when downloading it from a marketplace like [Dolistore](https://www.dolistore.com)),
-go to menu `Home> Setup> Modules> Deploy external module` and upload the zip file.
+### Desde archivo ZIP y la interfaz gráfica
 
-<!--
+Si el módulo está en un archivo ZIP listo para desplegar (por ejemplo, descargado desde [Dolistore](https://www.dolistore.com)), accede al menú `Inicio > Configuración > Módulos > Desplegar módulo externo` y sube el archivo ZIP.
 
-Note: If this screen tells you that there is no "custom" directory, check that your setup is correct:
+### Pasos finales
 
-- In your Dolibarr installation directory, edit the `htdocs/conf/conf.php` file and check that following lines are not commented:
+Usando tu navegador:
 
-    ```php
-    //$dolibarr_main_url_root_alt ...
-    //$dolibarr_main_document_root_alt ...
-    ```
+    - Inicia sesión en Dolibarr como super-administrador
+    - Ve a "Configuración" > "Módulos"
+    - Busca y habilita el módulo BusinessAnalytics
 
-- Uncomment them if necessary (delete the leading `//`) and assign the proper value according to your Dolibarr installation
+## Licencias
 
-    For example :
+### Código principal
 
-    - UNIX:
-        ```php
-        $dolibarr_main_url_root_alt = '/custom';
-        $dolibarr_main_document_root_alt = '/var/www/Dolibarr/htdocs/custom';
-        ```
+GPLv3 o (a tu elección) cualquier versión posterior. Consulta el archivo COPYING para más información.
 
-    - Windows:
-        ```php
-        $dolibarr_main_url_root_alt = '/custom';
-        $dolibarr_main_document_root_alt = 'C:/My Web Sites/Dolibarr/htdocs/custom';
-        ```
--->
+### Documentación
 
-<!--
+Todos los textos y archivos README están licenciados bajo [GFDL](https://www.gnu.org/licenses/fdl-1.3.es.html).
 
-### From a GIT repository
-
-Clone the repository in `$dolibarr_main_document_root_alt/businessanalytics`
-
-```shell
-cd ....../custom
-git clone git@github.com:gitlogin/businessanalytics.git businessanalytics
-```
-
--->
-
-### Final steps
-
-Using your browser:
-
-  - Log into Dolibarr as a super-administrator
-  - Go to "Setup"> "Modules"
-  - You should now be able to find and enable the module
-
-
-
-## Licenses
-
-### Main code
-
-GPLv3 or (at your option) any later version. See file COPYING for more information.
-
-### Documentation
-
-All texts and readme's are licensed under [GFDL](https://www.gnu.org/licenses/fdl-1.3.en.html).
