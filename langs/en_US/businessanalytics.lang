@@ -1,0 +1,43 @@
+# Translation file
+
+#
+# Generic
+#
+
+# Module label 'ModuleBusinessAnalyticsName'
+ModuleBusinessAnalyticsName = BusinessAnalytics
+# Module description 'ModuleBusinessAnalyticsDesc'
+ModuleBusinessAnalyticsDesc = BusinessAnalytics description
+
+#
+# Admin page
+#
+BusinessAnalyticsSetup = BusinessAnalytics setup
+Settings = Settings
+BusinessAnalyticsSetupPage = BusinessAnalytics setup page
+NewSection=New section
+BUSINESSANALYTICS_MYPARAM1 = My param 1
+BUSINESSANALYTICS_MYPARAM1Tooltip = My param 1 tooltip
+BUSINESSANALYTICS_MYPARAM2=My param 2
+BUSINESSANALYTICS_MYPARAM2Tooltip=My param 2 tooltip
+
+
+#
+# About page
+#
+About = About
+BusinessAnalyticsAbout = About BusinessAnalytics
+BusinessAnalyticsAboutPage = BusinessAnalytics about page
+
+#
+# Sample page
+#
+BusinessAnalyticsArea = Home BusinessAnalytics
+MyPageName = My page name
+Analytics Dashboard = Analytics Dashboard
+
+#
+# Sample widget
+#
+MyWidget = My widget
+MyWidgetDescription = My widget description
